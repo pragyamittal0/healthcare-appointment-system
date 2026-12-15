@@ -104,7 +104,14 @@ Actual credit usage depends on workload. Resource monitors do not cap every type
 
 ## Screenshots
 
-Add screenshots of the homepage, doctor discovery, appointment history and analytics dashboard here after verifying the application.
+Screenshots of the homepage, doctor discovery, appointment history and analytics dashboard here after verifying the application.
+<img width="1069" height="631" alt="find_doctor" src="https://github.com/user-attachments/assets/58d9381f-13e3-4afd-b92e-9d00d9786ce2" />
+<img width="1069" height="632" alt="my_appointments" src="https://github.com/user-attachments/assets/40412008-34e3-4270-8faf-5df25604d6e0" />
+<img width="1102" height="420" alt="data overview" src="https://github.com/user-attachments/assets/00fc7e27-4b84-4367-83cc-cd066d50b6d8" />
+<img width="1113" height="694" alt="trends" src="https://github.com/user-attachments/assets/1f44b57c-5d3a-4c6f-b94b-66a5d460e6f6" />
+<img width="1337" height="649" alt="main_page" src="https://github.com/user-attachments/assets/45d00c2c-cd31-4723-ad7b-7dadc295fbde" />
+<img width="1350" height="705" alt="first_page" src="https://github.com/user-attachments/assets/f046e3e9-2cf2-4457-8617-e1b96c274155" />
+
 
 ## Limitations and future work
 
@@ -116,4 +123,4 @@ Potential extensions include authenticated patient and provider portals, multili
 
 Pragya Mittal
 
-Built as an end-to-end cloud data engineering and healthcare analytics project for Vaidyo.
+Built as an end-to-end cloud data engineering and healthcare analytics project.
