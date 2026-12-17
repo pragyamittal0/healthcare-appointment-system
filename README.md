@@ -1,5 +1,5 @@
 
-# Healthcare Appointment Scheduling & Analytics
+# Healthcare Appointment Scheduling
 
 healthcare appointment scheduling and operational analytics prototype built with Snowflake, Snowpark, Python and Streamlit. It demonstrates how a cloud data platform can support doctor discovery, appointment management and healthcare reporting using synthetic data.
 
